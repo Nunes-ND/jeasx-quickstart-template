@@ -1,0 +1,22 @@
+{
+  "name": "jeasx-quickstart",
+  "homepage": "https://github.com/Nunes-ND/jeasx-quickstart-template",
+	"bugs": {
+		"url": "https://github.com/Nunes-ND/jeasx-quickstart-template/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Nunes-ND/jeasx-quickstart-template.git"
+	},
+  "type": "module",
+  "scripts": {
+    "start": "jeasx start",
+    "build": "jeasx build",
+    "dev": "jeasx dev",
+    "clean": "jeasx clean"
+  },
+  "dependencies": {
+    "fastify": "^5.5.0",
+    "jeasx": "1.8.5"
+  }
+}
